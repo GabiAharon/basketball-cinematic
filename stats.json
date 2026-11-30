@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T15:56:28.913800",
+  "last_updated": "2026-11-30T19:50:29.685820",
   "players": {
     "LeBron James": {
       "name": "LeBron James",
@@ -123,23 +123,23 @@
       "current_season": {
         "season": "2025-26",
         "team": "POR",
-        "gp": 21,
-        "ppg": 23.5,
+        "gp": 22,
+        "ppg": 22.8,
         "rpg": 6.3,
-        "apg": 5.6,
+        "apg": 5.4,
         "spg": 1.0,
         "bpg": 0.5,
         "fg_pct": 0,
-        "fg3_pct": 40.6,
-        "ft_pct": 70.7,
-        "total_pts": 494,
-        "total_reb": 132,
+        "fg3_pct": 39.4,
+        "ft_pct": 70.8,
+        "total_pts": 501,
+        "total_reb": 139,
         "total_ast": 118
       },
       "career": {
-        "gp": 442,
-        "total_pts": 6067,
-        "total_reb": 2802,
+        "gp": 443,
+        "total_pts": 6074,
+        "total_reb": 2809,
         "total_ast": 1555,
         "total_stl": 356,
         "total_blk": 207,
@@ -148,26 +148,26 @@
         "apg": 3.5,
         "fg_pct": 46.5,
         "seasons": 7,
-        "best_season_pts": 24.9,
+        "best_season_pts": 24.2,
         "best_season_reb": 7.3,
         "best_season_ast": 6.7
       },
       "last_game": {
-        "pts": 26,
+        "pts": 7,
         "reb": 7,
-        "ast": 7,
-        "stl": 2,
+        "ast": 0,
+        "stl": 0,
         "blk": 0,
-        "min": 37,
-        "fg_pct": 42.9,
-        "date": "Nov 28, 2026",
-        "matchup": "POR vs. GS",
+        "min": 15,
+        "fg_pct": 28.6,
+        "date": "Nov 29, 2026",
+        "matchup": "POR vs. NO",
         "result": "W",
         "score": {
-          "team1_abbr": "GS",
-          "team1_pts": 94,
+          "team1_abbr": "NO",
+          "team1_pts": 109,
           "team2_abbr": "POR",
-          "team2_pts": 116
+          "team2_pts": 112
         }
       },
       "season_history": [
@@ -206,10 +206,10 @@
         {
           "season": "2026-27",
           "team": "POR",
-          "gp": 17,
-          "ppg": 24.9,
+          "gp": 18,
+          "ppg": 23.9,
           "rpg": 6.6,
-          "apg": 6.2
+          "apg": 5.8
         }
       ]
     },
