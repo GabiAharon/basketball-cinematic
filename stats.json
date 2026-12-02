@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T19:50:29.685820",
+  "last_updated": "2026-12-02T03:47:49.025398",
   "players": {
     "LeBron James": {
       "name": "LeBron James",
@@ -17,18 +17,18 @@
       "current_season": {
         "season": "2025-26",
         "team": "PHI",
-        "gp": 18,
-        "ppg": 16.4,
+        "gp": 19,
+        "ppg": 16.6,
         "rpg": 6.8,
         "apg": 6.7,
         "spg": 1.1,
-        "bpg": 0.6,
+        "bpg": 0.5,
         "fg_pct": 0,
         "fg3_pct": 33.3,
         "ft_pct": 75.4,
-        "total_pts": 296,
-        "total_reb": 123,
-        "total_ast": 121
+        "total_pts": 316,
+        "total_reb": 130,
+        "total_ast": 128
       },
       "career": {
         "gp": 1638,
@@ -47,21 +47,21 @@
         "best_season_ast": 10.2
       },
       "last_game": {
-        "pts": 21,
+        "pts": 20,
         "reb": 7,
-        "ast": 6,
-        "stl": 0,
-        "blk": 1,
-        "min": 27,
-        "fg_pct": 61.5,
-        "date": "Nov 28, 2026",
-        "matchup": "PHI @ IND",
+        "ast": 7,
+        "stl": 1,
+        "blk": 0,
+        "min": 38,
+        "fg_pct": 75.0,
+        "date": "Dec 02, 2026",
+        "matchup": "PHI vs. MEM",
         "result": "W",
         "score": {
-          "team1_abbr": "PHI",
-          "team1_pts": 111,
-          "team2_abbr": "IND",
-          "team2_pts": 87
+          "team1_abbr": "MEM",
+          "team1_pts": 97,
+          "team2_abbr": "PHI",
+          "team2_pts": 103
         }
       },
       "season_history": [
