@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T03:47:49.025398",
+  "last_updated": "2026-12-03T08:29:58.583001",
   "players": {
     "LeBron James": {
       "name": "LeBron James",
@@ -24,18 +24,18 @@
         "spg": 1.1,
         "bpg": 0.5,
         "fg_pct": 0,
-        "fg3_pct": 33.3,
-        "ft_pct": 75.4,
+        "fg3_pct": 34.8,
+        "ft_pct": 74.2,
         "total_pts": 316,
         "total_reb": 130,
         "total_ast": 128
       },
       "career": {
-        "gp": 1638,
-        "total_pts": 43718,
-        "total_reb": 12206,
-        "total_ast": 12125,
-        "total_stl": 2434,
+        "gp": 1639,
+        "total_pts": 43738,
+        "total_reb": 12213,
+        "total_ast": 12132,
+        "total_stl": 2435,
         "total_blk": 1195,
         "ppg": 26.7,
         "rpg": 7.5,
@@ -100,8 +100,8 @@
         {
           "season": "2026-27",
           "team": "PHI",
-          "gp": 16,
-          "ppg": 17.4,
+          "gp": 17,
+          "ppg": 17.5,
           "rpg": 6.9,
           "apg": 6.8
         }
@@ -123,28 +123,28 @@
       "current_season": {
         "season": "2025-26",
         "team": "POR",
-        "gp": 22,
-        "ppg": 22.8,
-        "rpg": 6.3,
+        "gp": 23,
+        "ppg": 22.7,
+        "rpg": 6.7,
         "apg": 5.4,
         "spg": 1.0,
         "bpg": 0.5,
         "fg_pct": 0,
-        "fg3_pct": 39.4,
-        "ft_pct": 70.8,
-        "total_pts": 501,
-        "total_reb": 139,
-        "total_ast": 118
+        "fg3_pct": 37.5,
+        "ft_pct": 71.3,
+        "total_pts": 521,
+        "total_reb": 154,
+        "total_ast": 125
       },
       "career": {
-        "gp": 443,
-        "total_pts": 6074,
-        "total_reb": 2809,
-        "total_ast": 1555,
-        "total_stl": 356,
-        "total_blk": 207,
+        "gp": 444,
+        "total_pts": 6094,
+        "total_reb": 2824,
+        "total_ast": 1562,
+        "total_stl": 357,
+        "total_blk": 209,
         "ppg": 13.7,
-        "rpg": 6.3,
+        "rpg": 6.4,
         "apg": 3.5,
         "fg_pct": 46.5,
         "seasons": 7,
@@ -153,21 +153,21 @@
         "best_season_ast": 6.7
       },
       "last_game": {
-        "pts": 7,
-        "reb": 7,
-        "ast": 0,
-        "stl": 0,
-        "blk": 0,
-        "min": 15,
-        "fg_pct": 28.6,
-        "date": "Nov 29, 2026",
-        "matchup": "POR vs. NO",
-        "result": "W",
+        "pts": 20,
+        "reb": 15,
+        "ast": 7,
+        "stl": 1,
+        "blk": 2,
+        "min": 35,
+        "fg_pct": 35.7,
+        "date": "Dec 02, 2026",
+        "matchup": "POR vs. MIN",
+        "result": "L",
         "score": {
-          "team1_abbr": "NO",
-          "team1_pts": 109,
+          "team1_abbr": "MIN",
+          "team1_pts": 113,
           "team2_abbr": "POR",
-          "team2_pts": 112
+          "team2_pts": 104
         }
       },
       "season_history": [
@@ -206,10 +206,10 @@
         {
           "season": "2026-27",
           "team": "POR",
-          "gp": 18,
-          "ppg": 23.9,
-          "rpg": 6.6,
-          "apg": 5.8
+          "gp": 19,
+          "ppg": 23.7,
+          "rpg": 7.1,
+          "apg": 5.9
         }
       ]
     },
