@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T08:29:58.583001",
+  "last_updated": "2026-12-04T15:32:05.777615",
   "players": {
     "LeBron James": {
       "name": "LeBron James",
@@ -123,27 +123,27 @@
       "current_season": {
         "season": "2025-26",
         "team": "POR",
-        "gp": 23,
-        "ppg": 22.7,
-        "rpg": 6.7,
-        "apg": 5.4,
-        "spg": 1.0,
+        "gp": 24,
+        "ppg": 22.8,
+        "rpg": 6.8,
+        "apg": 5.6,
+        "spg": 0.9,
         "bpg": 0.5,
         "fg_pct": 0,
-        "fg3_pct": 37.5,
-        "ft_pct": 71.3,
-        "total_pts": 521,
-        "total_reb": 154,
-        "total_ast": 125
+        "fg3_pct": 38.2,
+        "ft_pct": 72.5,
+        "total_pts": 548,
+        "total_reb": 162,
+        "total_ast": 135
       },
       "career": {
-        "gp": 444,
-        "total_pts": 6094,
-        "total_reb": 2824,
-        "total_ast": 1562,
+        "gp": 445,
+        "total_pts": 6121,
+        "total_reb": 2832,
+        "total_ast": 1572,
         "total_stl": 357,
-        "total_blk": 209,
-        "ppg": 13.7,
+        "total_blk": 210,
+        "ppg": 13.8,
         "rpg": 6.4,
         "apg": 3.5,
         "fg_pct": 46.5,
@@ -153,21 +153,21 @@
         "best_season_ast": 6.7
       },
       "last_game": {
-        "pts": 20,
-        "reb": 15,
-        "ast": 7,
-        "stl": 1,
-        "blk": 2,
-        "min": 35,
-        "fg_pct": 35.7,
-        "date": "Dec 02, 2026",
-        "matchup": "POR vs. MIN",
-        "result": "L",
+        "pts": 27,
+        "reb": 8,
+        "ast": 10,
+        "stl": 0,
+        "blk": 1,
+        "min": 33,
+        "fg_pct": 54.5,
+        "date": "Dec 04, 2026",
+        "matchup": "POR vs. UTAH",
+        "result": "W",
         "score": {
-          "team1_abbr": "MIN",
-          "team1_pts": 113,
+          "team1_abbr": "UTAH",
+          "team1_pts": 109,
           "team2_abbr": "POR",
-          "team2_pts": 104
+          "team2_pts": 118
         }
       },
       "season_history": [
@@ -206,10 +206,10 @@
         {
           "season": "2026-27",
           "team": "POR",
-          "gp": 19,
-          "ppg": 23.7,
+          "gp": 20,
+          "ppg": 23.9,
           "rpg": 7.1,
-          "apg": 5.9
+          "apg": 6.1
         }
       ]
     },
