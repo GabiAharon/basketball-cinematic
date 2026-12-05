@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T15:32:05.777615",
+  "last_updated": "2026-12-05T16:00:07.017696",
   "players": {
     "LeBron James": {
       "name": "LeBron James",
@@ -17,28 +17,28 @@
       "current_season": {
         "season": "2025-26",
         "team": "PHI",
-        "gp": 19,
-        "ppg": 16.6,
-        "rpg": 6.8,
-        "apg": 6.7,
+        "gp": 20,
+        "ppg": 17.2,
+        "rpg": 6.7,
+        "apg": 6.6,
         "spg": 1.1,
         "bpg": 0.5,
         "fg_pct": 0,
-        "fg3_pct": 34.8,
-        "ft_pct": 74.2,
-        "total_pts": 316,
-        "total_reb": 130,
-        "total_ast": 128
+        "fg3_pct": 38.4,
+        "ft_pct": 75.4,
+        "total_pts": 344,
+        "total_reb": 134,
+        "total_ast": 132
       },
       "career": {
-        "gp": 1639,
-        "total_pts": 43738,
-        "total_reb": 12213,
-        "total_ast": 12132,
-        "total_stl": 2435,
+        "gp": 1640,
+        "total_pts": 43766,
+        "total_reb": 12217,
+        "total_ast": 12136,
+        "total_stl": 2436,
         "total_blk": 1195,
         "ppg": 26.7,
-        "rpg": 7.5,
+        "rpg": 7.4,
         "apg": 7.4,
         "fg_pct": 50.7,
         "seasons": 24,
@@ -47,21 +47,21 @@
         "best_season_ast": 10.2
       },
       "last_game": {
-        "pts": 20,
-        "reb": 7,
-        "ast": 7,
+        "pts": 28,
+        "reb": 4,
+        "ast": 4,
         "stl": 1,
         "blk": 0,
-        "min": 38,
-        "fg_pct": 75.0,
-        "date": "Dec 02, 2026",
-        "matchup": "PHI vs. MEM",
-        "result": "W",
+        "min": 36,
+        "fg_pct": 62.5,
+        "date": "Dec 05, 2026",
+        "matchup": "PHI @ ATL",
+        "result": "L",
         "score": {
-          "team1_abbr": "MEM",
-          "team1_pts": 97,
-          "team2_abbr": "PHI",
-          "team2_pts": 103
+          "team1_abbr": "PHI",
+          "team1_pts": 98,
+          "team2_abbr": "ATL",
+          "team2_pts": 107
         }
       },
       "season_history": [
@@ -100,10 +100,10 @@
         {
           "season": "2026-27",
           "team": "PHI",
-          "gp": 17,
-          "ppg": 17.5,
-          "rpg": 6.9,
-          "apg": 6.8
+          "gp": 18,
+          "ppg": 18.1,
+          "rpg": 6.8,
+          "apg": 6.7
         }
       ]
     },
