@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T22:50:38.443115",
+  "last_updated": "2026-12-13T22:26:32.513233",
   "players": {
     "LeBron James": {
       "name": "LeBron James",
@@ -17,26 +17,26 @@
       "current_season": {
         "season": "2025-26",
         "team": "PHI",
-        "gp": 21,
-        "ppg": 17.0,
-        "rpg": 6.8,
-        "apg": 6.5,
+        "gp": 22,
+        "ppg": 16.9,
+        "rpg": 6.6,
+        "apg": 6.4,
         "spg": 1.0,
         "bpg": 0.5,
         "fg_pct": 0,
-        "fg3_pct": 38.7,
-        "ft_pct": 74.6,
-        "total_pts": 356,
-        "total_reb": 142,
-        "total_ast": 136
+        "fg3_pct": 39.5,
+        "ft_pct": 73.0,
+        "total_pts": 372,
+        "total_reb": 146,
+        "total_ast": 141
       },
       "career": {
-        "gp": 1641,
-        "total_pts": 43778,
-        "total_reb": 12225,
-        "total_ast": 12140,
+        "gp": 1642,
+        "total_pts": 43794,
+        "total_reb": 12229,
+        "total_ast": 12145,
         "total_stl": 2436,
-        "total_blk": 1195,
+        "total_blk": 1196,
         "ppg": 26.7,
         "rpg": 7.4,
         "apg": 7.4,
@@ -47,21 +47,21 @@
         "best_season_ast": 10.2
       },
       "last_game": {
-        "pts": 12,
-        "reb": 8,
-        "ast": 4,
+        "pts": 16,
+        "reb": 4,
+        "ast": 5,
         "stl": 0,
-        "blk": 0,
-        "min": 32,
-        "fg_pct": 45.5,
-        "date": "Dec 11, 2026",
-        "matchup": "PHI vs. DET",
+        "blk": 1,
+        "min": 33,
+        "fg_pct": 50.0,
+        "date": "Dec 13, 2026",
+        "matchup": "PHI vs. ORL",
         "result": "L",
         "score": {
-          "team1_abbr": "DET",
-          "team1_pts": 110,
+          "team1_abbr": "ORL",
+          "team1_pts": 118,
           "team2_abbr": "PHI",
-          "team2_pts": 93
+          "team2_pts": 100
         }
       },
       "season_history": [
@@ -100,9 +100,9 @@
         {
           "season": "2026-27",
           "team": "PHI",
-          "gp": 19,
-          "ppg": 17.8,
-          "rpg": 6.8,
+          "gp": 20,
+          "ppg": 17.7,
+          "rpg": 6.7,
           "apg": 6.5
         }
       ]
@@ -123,29 +123,29 @@
       "current_season": {
         "season": "2025-26",
         "team": "POR",
-        "gp": 26,
-        "ppg": 23.0,
-        "rpg": 6.9,
-        "apg": 5.5,
+        "gp": 27,
+        "ppg": 23.1,
+        "rpg": 7.0,
+        "apg": 5.7,
         "spg": 1.0,
         "bpg": 0.5,
         "fg_pct": 0,
-        "fg3_pct": 38.6,
-        "ft_pct": 70.8,
-        "total_pts": 598,
-        "total_reb": 180,
-        "total_ast": 144
+        "fg3_pct": 38.8,
+        "ft_pct": 70.0,
+        "total_pts": 623,
+        "total_reb": 188,
+        "total_ast": 155
       },
       "career": {
-        "gp": 447,
-        "total_pts": 6171,
-        "total_reb": 2850,
-        "total_ast": 1581,
-        "total_stl": 360,
-        "total_blk": 210,
+        "gp": 448,
+        "total_pts": 6196,
+        "total_reb": 2858,
+        "total_ast": 1592,
+        "total_stl": 363,
+        "total_blk": 211,
         "ppg": 13.8,
         "rpg": 6.4,
-        "apg": 3.5,
+        "apg": 3.6,
         "fg_pct": 46.5,
         "seasons": 7,
         "best_season_pts": 24.2,
@@ -153,21 +153,21 @@
         "best_season_ast": 6.7
       },
       "last_game": {
-        "pts": 27,
-        "reb": 9,
-        "ast": 4,
-        "stl": 2,
-        "blk": 0,
-        "min": 33,
-        "fg_pct": 45.0,
-        "date": "Dec 11, 2026",
-        "matchup": "POR @ DAL",
+        "pts": 25,
+        "reb": 8,
+        "ast": 11,
+        "stl": 3,
+        "blk": 1,
+        "min": 35,
+        "fg_pct": 47.6,
+        "date": "Dec 13, 2026",
+        "matchup": "POR vs. ATL",
         "result": "L",
         "score": {
-          "team1_abbr": "POR",
-          "team1_pts": 95,
-          "team2_abbr": "DAL",
-          "team2_pts": 129
+          "team1_abbr": "ATL",
+          "team1_pts": 121,
+          "team2_abbr": "POR",
+          "team2_pts": 114
         }
       },
       "season_history": [
@@ -206,10 +206,10 @@
         {
           "season": "2026-27",
           "team": "POR",
-          "gp": 22,
+          "gp": 23,
           "ppg": 24.0,
           "rpg": 7.3,
-          "apg": 6.0
+          "apg": 6.2
         }
       ]
     },
@@ -229,51 +229,51 @@
       "current_season": {
         "season": "2025-26",
         "team": "GS",
-        "gp": 17,
+        "gp": 18,
         "ppg": 24.3,
-        "rpg": 2.9,
-        "apg": 3.8,
+        "rpg": 3.0,
+        "apg": 3.7,
         "spg": 0.8,
         "bpg": 0.1,
         "fg_pct": 0,
-        "fg3_pct": 49.2,
+        "fg3_pct": 48.0,
         "ft_pct": 97.8,
-        "total_pts": 413,
-        "total_reb": 50,
-        "total_ast": 64
+        "total_pts": 437,
+        "total_reb": 54,
+        "total_ast": 66
       },
       "career": {
-        "gp": 1081,
-        "total_pts": 26876,
-        "total_reb": 5013,
-        "total_ast": 6791,
+        "gp": 1082,
+        "total_pts": 26900,
+        "total_reb": 5017,
+        "total_ast": 6793,
         "total_stl": 1612,
         "total_blk": 284,
         "ppg": 24.9,
         "rpg": 4.6,
         "apg": 6.3,
-        "fg_pct": 47.1,
+        "fg_pct": 47.2,
         "seasons": 18,
         "best_season_pts": 32.0,
         "best_season_reb": 6.1,
         "best_season_ast": 8.5
       },
       "last_game": {
-        "pts": 23,
-        "reb": 1,
-        "ast": 6,
-        "stl": 2,
-        "blk": 1,
-        "min": 27,
-        "fg_pct": 46.7,
-        "date": "Dec 11, 2026",
-        "matchup": "GS vs. DEN",
+        "pts": 24,
+        "reb": 4,
+        "ast": 2,
+        "stl": 0,
+        "blk": 0,
+        "min": 30,
+        "fg_pct": 56.3,
+        "date": "Dec 13, 2026",
+        "matchup": "GS @ CLE",
         "result": "W",
         "score": {
-          "team1_abbr": "DEN",
-          "team1_pts": 117,
-          "team2_abbr": "GS",
-          "team2_pts": 142
+          "team1_abbr": "GS",
+          "team1_pts": 116,
+          "team2_abbr": "CLE",
+          "team2_pts": 106
         }
       },
       "season_history": [
@@ -312,10 +312,10 @@
         {
           "season": "2026-27",
           "team": "GS",
-          "gp": 12,
-          "ppg": 29.0,
-          "rpg": 3.3,
-          "apg": 4.0
+          "gp": 13,
+          "ppg": 28.6,
+          "rpg": 3.4,
+          "apg": 3.8
         }
       ]
     }
