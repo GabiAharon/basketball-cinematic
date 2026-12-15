@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T22:26:32.513233",
+  "last_updated": "2026-12-15T03:00:10.533982",
   "players": {
     "LeBron James": {
       "name": "LeBron James",
@@ -17,18 +17,18 @@
       "current_season": {
         "season": "2025-26",
         "team": "PHI",
-        "gp": 22,
-        "ppg": 16.9,
-        "rpg": 6.6,
+        "gp": 23,
+        "ppg": 16.8,
+        "rpg": 6.4,
         "apg": 6.4,
         "spg": 1.0,
         "bpg": 0.5,
         "fg_pct": 0,
         "fg3_pct": 39.5,
         "ft_pct": 73.0,
-        "total_pts": 372,
-        "total_reb": 146,
-        "total_ast": 141
+        "total_pts": 386,
+        "total_reb": 147,
+        "total_ast": 147
       },
       "career": {
         "gp": 1642,
@@ -47,21 +47,21 @@
         "best_season_ast": 10.2
       },
       "last_game": {
-        "pts": 16,
-        "reb": 4,
-        "ast": 5,
-        "stl": 0,
+        "pts": 14,
+        "reb": 1,
+        "ast": 6,
+        "stl": 3,
         "blk": 1,
-        "min": 33,
-        "fg_pct": 50.0,
-        "date": "Dec 13, 2026",
-        "matchup": "PHI vs. ORL",
+        "min": 29,
+        "fg_pct": 42.9,
+        "date": "Dec 15, 2026",
+        "matchup": "PHI @ ORL",
         "result": "L",
         "score": {
-          "team1_abbr": "ORL",
-          "team1_pts": 118,
-          "team2_abbr": "PHI",
-          "team2_pts": 100
+          "team1_abbr": "PHI",
+          "team1_pts": 101,
+          "team2_abbr": "ORL",
+          "team2_pts": 133
         }
       },
       "season_history": [
