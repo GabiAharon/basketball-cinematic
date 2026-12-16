@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T02:43:22.786670",
+  "last_updated": "2026-12-16T17:41:06.473255",
   "players": {
     "LeBron James": {
       "name": "LeBron James",
@@ -123,27 +123,27 @@
       "current_season": {
         "season": "2025-26",
         "team": "POR",
-        "gp": 27,
+        "gp": 28,
         "ppg": 23.1,
-        "rpg": 7.0,
-        "apg": 5.7,
+        "rpg": 6.8,
+        "apg": 5.8,
         "spg": 1.0,
-        "bpg": 0.5,
+        "bpg": 0.6,
         "fg_pct": 0,
-        "fg3_pct": 38.8,
-        "ft_pct": 70.0,
-        "total_pts": 623,
-        "total_reb": 188,
-        "total_ast": 155
+        "fg3_pct": 38.4,
+        "ft_pct": 70.3,
+        "total_pts": 648,
+        "total_reb": 191,
+        "total_ast": 161
       },
       "career": {
-        "gp": 448,
-        "total_pts": 6196,
-        "total_reb": 2858,
-        "total_ast": 1592,
-        "total_stl": 363,
-        "total_blk": 211,
-        "ppg": 13.8,
+        "gp": 449,
+        "total_pts": 6221,
+        "total_reb": 2861,
+        "total_ast": 1598,
+        "total_stl": 364,
+        "total_blk": 213,
+        "ppg": 13.9,
         "rpg": 6.4,
         "apg": 3.6,
         "fg_pct": 46.5,
@@ -154,20 +154,20 @@
       },
       "last_game": {
         "pts": 25,
-        "reb": 8,
-        "ast": 11,
-        "stl": 3,
-        "blk": 1,
-        "min": 35,
-        "fg_pct": 47.6,
-        "date": "Dec 13, 2026",
-        "matchup": "POR vs. ATL",
+        "reb": 3,
+        "ast": 6,
+        "stl": 1,
+        "blk": 2,
+        "min": 37,
+        "fg_pct": 45.5,
+        "date": "Dec 16, 2026",
+        "matchup": "POR vs. DEN",
         "result": "L",
         "score": {
-          "team1_abbr": "ATL",
-          "team1_pts": 121,
+          "team1_abbr": "DEN",
+          "team1_pts": 120,
           "team2_abbr": "POR",
-          "team2_pts": 114
+          "team2_pts": 111
         }
       },
       "season_history": [
@@ -206,9 +206,9 @@
         {
           "season": "2026-27",
           "team": "POR",
-          "gp": 23,
-          "ppg": 24.0,
-          "rpg": 7.3,
+          "gp": 24,
+          "ppg": 24.1,
+          "rpg": 7.1,
           "apg": 6.2
         }
       ]
