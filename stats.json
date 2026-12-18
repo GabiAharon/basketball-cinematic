@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T13:54:01.788783",
+  "last_updated": "2026-12-18T13:31:02.943573",
   "players": {
     "LeBron James": {
       "name": "LeBron James",
@@ -17,26 +17,26 @@
       "current_season": {
         "season": "2025-26",
         "team": "PHI",
-        "gp": 23,
-        "ppg": 16.8,
+        "gp": 24,
+        "ppg": 17.0,
         "rpg": 6.4,
         "apg": 6.4,
         "spg": 1.0,
         "bpg": 0.5,
         "fg_pct": 0,
-        "fg3_pct": 38.6,
-        "ft_pct": 73.0,
-        "total_pts": 386,
-        "total_reb": 147,
-        "total_ast": 147
+        "fg3_pct": 40.2,
+        "ft_pct": 73.4,
+        "total_pts": 407,
+        "total_reb": 154,
+        "total_ast": 153
       },
       "career": {
-        "gp": 1643,
-        "total_pts": 43808,
-        "total_reb": 12230,
-        "total_ast": 12151,
-        "total_stl": 2439,
-        "total_blk": 1197,
+        "gp": 1644,
+        "total_pts": 43829,
+        "total_reb": 12237,
+        "total_ast": 12157,
+        "total_stl": 2440,
+        "total_blk": 1198,
         "ppg": 26.7,
         "rpg": 7.4,
         "apg": 7.4,
@@ -47,21 +47,21 @@
         "best_season_ast": 10.2
       },
       "last_game": {
-        "pts": 14,
-        "reb": 1,
+        "pts": 21,
+        "reb": 7,
         "ast": 6,
-        "stl": 3,
+        "stl": 1,
         "blk": 1,
-        "min": 29,
-        "fg_pct": 42.9,
-        "date": "Dec 15, 2026",
-        "matchup": "PHI @ ORL",
-        "result": "L",
+        "min": 38,
+        "fg_pct": 63.6,
+        "date": "Dec 18, 2026",
+        "matchup": "PHI vs. DAL",
+        "result": "W",
         "score": {
-          "team1_abbr": "PHI",
-          "team1_pts": 101,
-          "team2_abbr": "ORL",
-          "team2_pts": 133
+          "team1_abbr": "DAL",
+          "team1_pts": 108,
+          "team2_abbr": "PHI",
+          "team2_pts": 111
         }
       },
       "season_history": [
@@ -100,9 +100,9 @@
         {
           "season": "2026-27",
           "team": "PHI",
-          "gp": 21,
-          "ppg": 17.5,
-          "rpg": 6.4,
+          "gp": 22,
+          "ppg": 17.7,
+          "rpg": 6.5,
           "apg": 6.4
         }
       ]
@@ -123,24 +123,24 @@
       "current_season": {
         "season": "2025-26",
         "team": "POR",
-        "gp": 28,
+        "gp": 29,
         "ppg": 23.1,
-        "rpg": 6.8,
+        "rpg": 6.9,
         "apg": 5.8,
         "spg": 1.0,
         "bpg": 0.6,
         "fg_pct": 0,
-        "fg3_pct": 38.4,
-        "ft_pct": 70.3,
-        "total_pts": 648,
-        "total_reb": 191,
-        "total_ast": 161
+        "fg3_pct": 37.0,
+        "ft_pct": 69.7,
+        "total_pts": 670,
+        "total_reb": 201,
+        "total_ast": 168
       },
       "career": {
-        "gp": 449,
-        "total_pts": 6221,
-        "total_reb": 2861,
-        "total_ast": 1598,
+        "gp": 450,
+        "total_pts": 6243,
+        "total_reb": 2871,
+        "total_ast": 1605,
         "total_stl": 364,
         "total_blk": 213,
         "ppg": 13.9,
@@ -153,21 +153,21 @@
         "best_season_ast": 6.7
       },
       "last_game": {
-        "pts": 25,
-        "reb": 3,
-        "ast": 6,
-        "stl": 1,
-        "blk": 2,
-        "min": 37,
-        "fg_pct": 45.5,
-        "date": "Dec 16, 2026",
-        "matchup": "POR vs. DEN",
-        "result": "L",
+        "pts": 22,
+        "reb": 10,
+        "ast": 7,
+        "stl": 0,
+        "blk": 0,
+        "min": 36,
+        "fg_pct": 40.0,
+        "date": "Dec 18, 2026",
+        "matchup": "POR @ IND",
+        "result": "W",
         "score": {
-          "team1_abbr": "DEN",
-          "team1_pts": 120,
-          "team2_abbr": "POR",
-          "team2_pts": 111
+          "team1_abbr": "POR",
+          "team1_pts": 108,
+          "team2_abbr": "IND",
+          "team2_pts": 100
         }
       },
       "season_history": [
@@ -206,9 +206,9 @@
         {
           "season": "2026-27",
           "team": "POR",
-          "gp": 24,
-          "ppg": 24.1,
-          "rpg": 7.1,
+          "gp": 25,
+          "ppg": 24.0,
+          "rpg": 7.2,
           "apg": 6.2
         }
       ]
