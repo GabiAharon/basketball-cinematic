@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T16:28:22.990589",
+  "last_updated": "2026-12-22T14:43:10.189875",
   "players": {
     "LeBron James": {
       "name": "LeBron James",
@@ -17,25 +17,25 @@
       "current_season": {
         "season": "2025-26",
         "team": "PHI",
-        "gp": 24,
-        "ppg": 17.0,
+        "gp": 25,
+        "ppg": 17.1,
         "rpg": 6.4,
-        "apg": 6.4,
+        "apg": 6.5,
         "spg": 1.0,
         "bpg": 0.5,
         "fg_pct": 0,
-        "fg3_pct": 40.2,
+        "fg3_pct": 41.2,
         "ft_pct": 73.4,
-        "total_pts": 407,
-        "total_reb": 154,
-        "total_ast": 153
+        "total_pts": 428,
+        "total_reb": 159,
+        "total_ast": 162
       },
       "career": {
-        "gp": 1644,
-        "total_pts": 43829,
-        "total_reb": 12237,
-        "total_ast": 12157,
-        "total_stl": 2440,
+        "gp": 1645,
+        "total_pts": 43850,
+        "total_reb": 12242,
+        "total_ast": 12166,
+        "total_stl": 2441,
         "total_blk": 1198,
         "ppg": 26.7,
         "rpg": 7.4,
@@ -48,20 +48,20 @@
       },
       "last_game": {
         "pts": 21,
-        "reb": 7,
-        "ast": 6,
+        "reb": 5,
+        "ast": 9,
         "stl": 1,
-        "blk": 1,
-        "min": 38,
-        "fg_pct": 63.6,
-        "date": "Dec 18, 2026",
-        "matchup": "PHI vs. DAL",
-        "result": "W",
+        "blk": 0,
+        "min": 34,
+        "fg_pct": 50.0,
+        "date": "Dec 22, 2026",
+        "matchup": "PHI @ CHA",
+        "result": "L",
         "score": {
-          "team1_abbr": "DAL",
-          "team1_pts": 108,
-          "team2_abbr": "PHI",
-          "team2_pts": 111
+          "team1_abbr": "PHI",
+          "team1_pts": 96,
+          "team2_abbr": "CHA",
+          "team2_pts": 107
         }
       },
       "season_history": [
@@ -100,10 +100,10 @@
         {
           "season": "2026-27",
           "team": "PHI",
-          "gp": 22,
-          "ppg": 17.7,
-          "rpg": 6.5,
-          "apg": 6.4
+          "gp": 23,
+          "ppg": 17.8,
+          "rpg": 6.4,
+          "apg": 6.5
         }
       ]
     },
@@ -123,51 +123,51 @@
       "current_season": {
         "season": "2025-26",
         "team": "POR",
-        "gp": 30,
-        "ppg": 22.9,
+        "gp": 31,
+        "ppg": 22.5,
         "rpg": 7.1,
         "apg": 5.9,
         "spg": 1.0,
         "bpg": 0.5,
         "fg_pct": 0,
-        "fg3_pct": 36.1,
-        "ft_pct": 69.3,
-        "total_pts": 686,
-        "total_reb": 213,
-        "total_ast": 177
+        "fg3_pct": 34.4,
+        "ft_pct": 68.1,
+        "total_pts": 698,
+        "total_reb": 219,
+        "total_ast": 183
       },
       "career": {
-        "gp": 451,
-        "total_pts": 6259,
-        "total_reb": 2883,
-        "total_ast": 1614,
-        "total_stl": 364,
+        "gp": 452,
+        "total_pts": 6271,
+        "total_reb": 2889,
+        "total_ast": 1620,
+        "total_stl": 365,
         "total_blk": 213,
         "ppg": 13.9,
         "rpg": 6.4,
         "apg": 3.6,
-        "fg_pct": 46.4,
+        "fg_pct": 46.3,
         "seasons": 7,
         "best_season_pts": 24.2,
         "best_season_reb": 7.4,
         "best_season_ast": 6.7
       },
       "last_game": {
-        "pts": 16,
-        "reb": 12,
-        "ast": 9,
-        "stl": 0,
+        "pts": 12,
+        "reb": 6,
+        "ast": 6,
+        "stl": 1,
         "blk": 0,
-        "min": 40,
-        "fg_pct": 29.4,
-        "date": "Dec 19, 2026",
-        "matchup": "POR @ CHA",
-        "result": "W",
+        "min": 32,
+        "fg_pct": 25.0,
+        "date": "Dec 22, 2026",
+        "matchup": "POR @ BKN",
+        "result": "L",
         "score": {
           "team1_abbr": "POR",
-          "team1_pts": 119,
-          "team2_abbr": "CHA",
-          "team2_pts": 108
+          "team1_pts": 95,
+          "team2_abbr": "BKN",
+          "team2_pts": 112
         }
       },
       "season_history": [
@@ -206,8 +206,8 @@
         {
           "season": "2026-27",
           "team": "POR",
-          "gp": 26,
-          "ppg": 23.7,
+          "gp": 27,
+          "ppg": 23.3,
           "rpg": 7.4,
           "apg": 6.3
         }
